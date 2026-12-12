@@ -72,13 +72,22 @@ ObituaryMonitor provides a Death Verification API that allows developers to prog
 
 Everything profiled for ObituaryMonitor is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/obituarymonitor/](https://apis.io/providers/obituarymonitor/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (4)
 
 - [ObituaryMonitor Verify API](https://apis.io/apis/obituarymonitor/obituarymonitor-verify-api/) — Single-person, sync batch (up to 50), and async batch (up to 5,000) death verification, named family for a verified death, and CSV export of async batch…
+- [ObituaryMonitor Daily County Intelligence API](https://apis.io/apis/obituarymonitor/obituarymonitor-daily-county-intelligence-api/) — List new obituary notices with GET /api/v1/county-feed/notices. This is a separate product from death verification.
+- [ObituaryMonitor Observability API](https://apis.io/apis/obituarymonitor/obituarymonitor-observability-api/) — List the authenticated account's verification request log, with filters and optional CSV download.
+- [ObituaryMonitor Watches API](https://apis.io/apis/obituarymonitor/obituarymonitor-watches-api/) — Create, list, retrieve, and cancel monitor-and-notify watches that re-verify a subject and POST a signed webhook on a match.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Obituarymonitor Webhooks](https://apis.io/asyncapis/obituarymonitor/obituarymonitor-webhooks/)
 
 #### Agentic access (1)
 
@@ -95,16 +104,23 @@ The data models the API reads and writes.
 - [VerifyRequest](https://apis.io/schemas/obituarymonitor/obituarymonitor-verify-request/)
 - [VerifyResponse](https://apis.io/schemas/obituarymonitor/obituarymonitor-verify-response/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Obituarymonitor Context](https://apis.io/jsonld/obituarymonitor/obituarymonitor-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [ObituaryMonitor API Rules](https://apis.io/rules/obituarymonitor/obituarymonitor-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [ObituaryMonitor Authentication](https://apis.io/security/obituarymonitor/obituarymonitor-authentication/)
 - [ObituaryMonitor Domain Security](https://apis.io/security/obituarymonitor/obituarymonitor-domain-security/)
 
 #### Plans and pricing (1)
@@ -120,6 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://obituarymonitor.com)
 - [Documentation](https://obituarymonitor.com/docs/api/verify)
 - [Getting started](https://obituarymonitor.com/get-started)
+- [API reference](https://obituarymonitor.com/docs/api/verify/changelog)
 - [Pricing](https://obituarymonitor.com/pricing)
 - [Support](https://obituarymonitor.com/help)
 - [Security](https://obituarymonitor.com/security)
@@ -128,32 +145,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.5** — strong · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 47.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 62.0 |
-| Contract governance | 79.1 |
+| Discoverability | 66.1 |
+| Contract quality | 65.3 |
+| Contract governance | 22.0 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 42.1 |
-| Access clarity | 59.1 |
+| Developer ergonomics | 37.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 48.2** — agent-native
+**Agent readiness 38.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
