@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ObituaryMonitor provides a Death Verification API that allows developers to programmatically confirm whether an individual has passed away. The service aggregates data from over 17,000 public funeral-home and newspaper sources across the United States, delivering real-time alerts and verification reports for law firms, insurance companies, real‑estate investors, and other organizations that need accurate death status information. Features include daily county intelligence feeds, deceased‑suppression lists for marketing, and court‑ready verification documents, all accessible via a RESTful API with comprehensive documentation and test keys.
+ObituaryMonitor provides death verification and daily obituary data by county and nationwide, built from obituaries published across all 50 states and Washington, D.C., with an MCP server for AI assistants. Its Death Verification API checks whether a person has died, for one person or in batches, and can return named family for a verified death. Daily County Intelligence delivers new obituaries by county, Daily National Intelligence covers the whole country, and the MCP server exposes verification, county notices and feed exports to AI assistants using a bearer API key.
 
-**Areas:** Company · DeathVerification · API · LegalTech · Data
+**Areas:** Company · DeathVerification · API · LegalTech · Data · Obituaries · MCP
 
 ## ObituaryMonitor on APIs.io
 
@@ -74,9 +74,9 @@ Everything profiled for ObituaryMonitor is published on APIs.io rather than in t
 
 ### APIs (4)
 
-- [ObituaryMonitor Verify API](https://apis.io/apis/obituarymonitor/obituarymonitor-verify-api/) — Single-person, sync batch (up to 50), and async batch (up to 5,000) death verification, named family for a verified death, and CSV export of async batch…
 - [ObituaryMonitor Daily County Intelligence API](https://apis.io/apis/obituarymonitor/obituarymonitor-daily-county-intelligence-api/) — List new obituary notices with GET /api/v1/county-feed/notices. This is a separate product from death verification.
 - [ObituaryMonitor Observability API](https://apis.io/apis/obituarymonitor/obituarymonitor-observability-api/) — List the authenticated account's verification request log, with filters and optional CSV download.
+- [ObituaryMonitor Verify API](https://apis.io/apis/obituarymonitor/obituarymonitor-verify-api/) — Single-person, sync batch (up to 50), and async batch (up to 5,000) death verification, named family for a verified death, and CSV export of async batch…
 - [ObituaryMonitor Watches API](https://apis.io/apis/obituarymonitor/obituarymonitor-watches-api/) — Create, list, retrieve, and cancel monitor-and-notify watches that re-verify a subject and POST a signed webhook on a match.
 
 ### Published properties
@@ -110,6 +110,12 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Obituarymonitor Context](https://apis.io/jsonld/obituarymonitor/obituarymonitor-context/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ObituaryMonitor Openapi Overlay](https://apis.io/overlays/obituarymonitor/obituarymonitor-openapi-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -129,6 +135,12 @@ Published plans, tiers and prices.
 
 - [ObituaryMonitor Plans Pricing](https://apis.io/plans/obituarymonitor/obituarymonitor-plans-pricing/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [ObituaryMonitor Rate Limits](https://apis.io/rate-limits/obituarymonitor/obituarymonitor-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -136,9 +148,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://obituarymonitor.com)
 - [Documentation](https://obituarymonitor.com/docs/api/verify)
 - [Getting started](https://obituarymonitor.com/get-started)
-- [API reference](https://obituarymonitor.com/docs/api/verify/changelog)
+- [API reference](https://obituarymonitor.com/docs/api/verify)
 - [Pricing](https://obituarymonitor.com/pricing)
+- [Sign up](https://obituarymonitor.com/signup/daily-county-intelligence)
 - [Support](https://obituarymonitor.com/help)
+- [Changelog](https://obituarymonitor.com/docs/api/verify/changelog)
+- [Blog](https://obituarymonitor.com/guides)
 - [Security](https://obituarymonitor.com/security)
 - [Terms of service](https://obituarymonitor.com/terms)
 - [Privacy policy](https://obituarymonitor.com/privacy)
