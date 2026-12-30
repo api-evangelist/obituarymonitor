@@ -95,10 +95,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ObituaryMonitor Agentic Access](https://apis.io/agentic-access/obituarymonitor/obituarymonitor-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [CountyFeedCsvExport](https://apis.io/schemas/obituarymonitor/obituarymonitor-county-feed-csv-export/)
+- [Notice](https://apis.io/schemas/obituarymonitor/obituarymonitor-notice/)
+- [RequestLogPage](https://apis.io/schemas/obituarymonitor/obituarymonitor-request-log-page/)
 - [VerifyFamilyDelivery](https://apis.io/schemas/obituarymonitor/obituarymonitor-verify-family-delivery/)
 - [VerifyFamilyPending](https://apis.io/schemas/obituarymonitor/obituarymonitor-verify-family-pending/)
 - [VerifyRequest](https://apis.io/schemas/obituarymonitor/obituarymonitor-verify-request/)
