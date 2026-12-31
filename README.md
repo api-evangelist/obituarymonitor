@@ -74,7 +74,7 @@ Everything profiled for ObituaryMonitor is published on APIs.io rather than in t
 
 ### APIs (4)
 
-- [ObituaryMonitor Daily County Intelligence API](https://apis.io/apis/obituarymonitor/obituarymonitor-daily-county-intelligence-api/) — List new obituary notices with GET /api/v1/county-feed/notices. This is a separate product from death verification.
+- [ObituaryMonitor Daily County Intelligence API](https://apis.io/apis/obituarymonitor/obituarymonitor-daily-county-intelligence-api/) — List new obituary notices with GET /api/v1/county-feed/notices, and create and download CSV exports. Daily County Intelligence and Daily National…
 - [ObituaryMonitor Observability API](https://apis.io/apis/obituarymonitor/obituarymonitor-observability-api/) — List the authenticated account's verification request log, with filters and optional CSV download.
 - [ObituaryMonitor Verify API](https://apis.io/apis/obituarymonitor/obituarymonitor-verify-api/) — Single-person, sync batch (up to 50), and async batch (up to 5,000) death verification, named family for a verified death, and CSV export of async batch…
 - [ObituaryMonitor Watches API](https://apis.io/apis/obituarymonitor/obituarymonitor-watches-api/) — Create, list, retrieve, and cancel monitor-and-notify watches that re-verify a subject and POST a signed webhook on a match.
@@ -88,6 +88,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Obituarymonitor Webhooks](https://apis.io/asyncapis/obituarymonitor/obituarymonitor-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [obituarymonitor-mcp.yml](https://apis.io/servers/obituarymonitor/obituarymonitor-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -163,33 +169,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.2** — developing · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 65.0** — strong · rubric 0.42.1 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 65.3 |
+| Discoverability | 86.7 |
+| Contract quality | 76.4 |
 | Contract governance | 22.0 |
-| Operational transparency | 9.5 |
-| Developer ergonomics | 37.5 |
+| Operational transparency | 66.7 |
+| Developer ergonomics | 64.5 |
 | Access clarity | 61.7 |
 
-**Agent readiness 38.4** — agent-ready
+**Agent readiness 48.2** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | — |
-| Auth Clarity | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
-| Event Surface Described | — |
-| Agent Skills | derived (partial credit) |
-| Well Known Catalog | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -197,15 +203,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/obituarymonitor/](https://apis.io/providers/obituarymonitor/).
 
